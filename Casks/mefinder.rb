@@ -1,9 +1,9 @@
 cask "mefinder" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.6.6"
-  sha256 arm:   "7616f306908b631cc117d327f43e7335db1504ad0a1d36888c4ce22bda716c69",
-         intel: "13b90cbe131cdfc0e8e6924fc3e18198ae02fc4acceebb3b320a6ef30dd66b0f"
+  version "0.6.7"
+  sha256 arm:   "b9a0226065eae648e73812e7d77c3dcd23b984dea3f93d37d30f7d65d8e2f18d",
+         intel: "860c7eceb97c41f4da4adc7df5c5ccc1a2f9eb5344167acab58287b7ddd88082"
 
   url "https://github.com/sabercomo/MEFinder/releases/download/v#{version}/MEFinder-v#{version}-macos-#{arch}.dmg"
   name "MEFinder"
